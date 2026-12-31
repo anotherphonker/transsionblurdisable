@@ -1,0 +1,7 @@
+ro.tr_animation.platform_level=1
+ro.tr_perf.launch_start_exit.model=1
+ro.tr_perf.power_keyguard_animation.model=1
+ro.tr_perf.recent_animation.model=1
+ro.tr_perf.unlock_mode.model=1
+ro.surface_flinger.supports_background_blur=0
+ro.sf.blurs_are_expensive=1

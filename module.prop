@@ -1,0 +1,6 @@
+id=blur_animation_off
+name=HiOS lite (blur off)
+author=resul
+version=v0.1-test
+versionCode=1
+description=Experimental: lower HiOS animation level and disable background blur
